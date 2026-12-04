@@ -1,0 +1,26 @@
+{
+  "machine": {
+    "id": "AMR3DS",
+    "model": "AMR3DS_AMR",
+    "kind": "STK3DS",
+    "alias": "AMR3DS",
+    "controllerName": "AMR3DS",
+    "vendor": "DAIM",
+    "driverType": "GraphQL",
+    "disabled": false,
+    "inactive": false,
+    "syncRequired": true
+  },
+  "pool": {
+    "id": 1,
+    "name": "AMR3DS"
+  },
+  "transportDomain": {
+    "id": 1,
+    "name": "AMR3DS",
+    "machineKind": "AMR3DS",
+    "allowedCarrierTypes": [
+      "Pallet"
+    ]
+  }
+}
