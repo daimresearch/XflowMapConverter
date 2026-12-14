@@ -11,16 +11,23 @@
     "inactive": false,
     "syncRequired": true
   },
-  "pool": {
-    "id": 1,
-    "name": "AMR3DS"
-  },
-  "transportDomain": {
-    "id": 1,
-    "name": "AMR3DS",
-    "machineKind": "AMR3DS",
-    "allowedCarrierTypes": [
-      "Pallet"
-    ]
-  }
+  "pools": [
+    {
+      "id": 1,
+      "name": "AMR3DS",
+      "machineKind": "AMRSYS",
+      "unitIds": []
+    }
+  ],
+  "transportDomains": [
+    {
+      "id": 1,
+      "name": "AMR3DS",
+      "machineKind": "AMR3DS",
+      "allowedCarrierTypes": [
+        "Pallet"
+      ],
+      "unitIds": []
+    }
+  ]
 }
